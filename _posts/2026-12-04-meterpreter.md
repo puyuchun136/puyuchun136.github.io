@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 网络安全作业：Meterpreter 远程控制与一句话木马
+title: Meterpreter 远程控制与一句话木马
 date: 2026-12-04 12:00:00 +0800
 categories: 网络安全 渗透测试
 ---
