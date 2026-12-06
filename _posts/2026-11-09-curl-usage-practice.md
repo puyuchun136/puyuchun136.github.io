@@ -1,7 +1,7 @@
 ```yaml
 ---
 layout: post
-title: 网络安全作业：curl命令基础使用练习
+title: curl命令基础使用练习
 date: 2026-11-09 12:00:00 +0800
 categories: 网络安全 工具使用
 ---
